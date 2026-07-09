@@ -20,6 +20,7 @@
 
 ;; doom-ui.el
 (package! nerd-icons :pin "2247dfb513a80aa5b1047f04fd9f2e9b41f336fd")
+(package! rainbow-delimiters :pin "f40ece58df8b2f0fb6c8576b527755a552a5e763")
 
 ;; doom-projects.el
 (package! project :pin "6be4c7c464110d26094c452aab5069094b8d5009")

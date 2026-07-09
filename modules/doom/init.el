@@ -41,4 +41,13 @@
              nerd-icons-pomicon
              nerd-icons-powerline))
 
+
+(use-package! rainbow-delimiters
+  :config
+  ;; Helps us distinguish stacked delimiter pairs, especially in parentheses-drunk
+  ;; languages like Lisp. I reduce it from its default of 9 to reduce the
+  ;; complexity of the font-lock keyword and hopefully buy us a few ms of
+  ;; performance.
+  (setq rainbow-delimiters-max-face-count 4))
+
 ;;; init.el ends here
